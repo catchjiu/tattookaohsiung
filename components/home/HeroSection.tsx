@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { HeroSlider } from "./HeroSlider";
+import { HeroSocialPins } from "./HeroSocialPins";
 
 const CYAN = "#00e5ff";
 
@@ -22,6 +23,16 @@ export function HeroSection({ imageUrls = [] }: Props) {
   return (
     <section className="relative min-h-[100dvh] overflow-hidden bg-charcoal">
       <HeroSlider imageUrls={imageUrls} intervalMs={5000} />
+
+      <motion.nav
+        aria-label="Social"
+        initial={{ opacity: 0, y: -8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
+        className="absolute inset-x-0 top-6 z-20 flex justify-center"
+      >
+        <HeroSocialPins />
+      </motion.nav>
 
       <div className="relative z-10 flex min-h-[100dvh] flex-col justify-end px-8 pb-24 pt-32 md:px-16 lg:px-24">
         <div className="mx-auto w-full max-w-4xl text-center">
