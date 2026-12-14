@@ -18,7 +18,10 @@
   "hero": {
     "location": "Kaohsiung",
     "tagline": "Professional tattoo studio in Kaohsiung. Precision realism and fine-line artistry where every detail matters.",
+    "services": "We also offer professional SMP and permanent makeup.",
     "bookSession": "Book a Session",
+    "askQuestion": "Ask a Question",
+    "askQuestionAria": "Ask a question on LINE",
     "permanentMakeup": "Permanent Makeup"
   },
   "footer": {

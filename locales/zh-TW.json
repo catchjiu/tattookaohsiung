@@ -18,7 +18,10 @@
   "hero": {
     "location": "高雄",
     "tagline": "高雄專業刺青工作室｜精準寫實刺青與細線條藝術，每個細節都至關重要。",
+    "services": "同時提供專業 SMP 紋髮\n與半永久彩妝服務。",
     "bookSession": "預約諮詢",
+    "askQuestion": "線上提問",
+    "askQuestionAria": "用 LINE 線上提問",
     "permanentMakeup": "紋繡／半永久彩妝"
   },
   "footer": {
